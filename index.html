@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfólio dark premium da NyxVantore_Designs, estúdio de design gráfico com IA, estética cyber-goth, gamer, anime, streetwear e social media."
+    />
+    <title>NyxVantore_Designs | Portfólio Dark Premium</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="data.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <div class="preloader" id="preloader" role="status" aria-live="polite">
+      <div class="preloader-noise" aria-hidden="true"></div>
+      <div class="preloader-mark">
+        <span class="glitch" data-text="NyxVantore_Designs">NyxVantore_Designs</span>
+        <span class="loading-line" aria-hidden="true"></span>
+      </div>
+      <span class="sr-only">Carregando portfólio</span>
+    </div>
+
+    <header class="site-header" id="topo">
+      <nav class="nav-shell" aria-label="Navegação principal">
+        <a class="brand-link" href="#inicio" aria-label="NyxVantore_Designs início">
+          NyxVantore_Designs
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-controls="primary-menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-menu" id="primary-menu">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#processo">Processo</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero section" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-texture" aria-hidden="true"></div>
+        <span class="moon-mark" aria-hidden="true"></span>
+        <span class="cross-mark cross-mark-one" aria-hidden="true"></span>
+        <span class="cross-mark cross-mark-two" aria-hidden="true"></span>
+
+        <div class="section-inner hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Dark premium graphic design</p>
+            <h1 class="hero-title glitch" id="hero-title" data-text="NyxVantore_&#10;Designs">
+              <span>NyxVantore_</span>
+              <span>Designs</span>
+            </h1>
+            <p class="hero-subtitle">
+              Design gráfico dark, moderno e criativo com IA
+            </p>
+            <p class="hero-impact">Design que transmite. Identidade que marca.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#portfolio">Ver portfólio</a>
+              <a
+                class="btn btn-ghost"
+                href="https://www.instagram.com/nyxvantore_designs/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Chamar no Instagram
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-panel reveal tilt-card" aria-label="Resumo do portfólio">
+            <div class="panel-grid" aria-hidden="true">
+              <span>NYX</span>
+              <span>AI</span>
+              <span>GOTH</span>
+              <span>DESIGN</span>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <strong data-counter="projects">0</strong>
+                <span>Projetos</span>
+              </div>
+              <div>
+                <strong data-counter="services">0</strong>
+                <span>Serviços</span>
+              </div>
+              <div>
+                <strong data-counter="categories">0</strong>
+                <span>Categorias</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="sobre" aria-labelledby="about-title">
+        <div class="section-inner split-layout">
+          <div class="section-kicker reveal">
+            <span>01</span>
+            <p>Sobre</p>
+          </div>
+          <div class="section-content reveal">
+            <h2 id="about-title">Identidade visual para marcas que vivem no escuro criativo.</h2>
+            <p>
+              A NyxVantore_Designs cria identidades visuais, posts, logos,
+              mockups e artes conceituais com estética dark, cyber-goth, gamer,
+              anime, streetwear e social media. O foco é transformar atmosfera
+              em presença visual: limpa, sombria, intensa e memorável.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services-section" id="servicos" aria-labelledby="services-title">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Serviços</p>
+            <h2 id="services-title">Criação visual com peso, intenção e acabamento.</h2>
+          </div>
+          <div class="services-grid" data-services-grid>
+            <article class="service-card reveal tilt-card">
+              <span class="service-index">01</span>
+              <h3>Logos</h3>
+              <p>Marcas dark, minimalistas ou agressivas com assinatura forte.</p>
+            </article>
+            <article class="service-card reveal tilt-card">
+              <span class="service-index">02</span>
+              <h3>Branding</h3>
+              <p>Sistemas visuais completos para presença premium e underground.</p>
+            </article>
+            <article class="service-card reveal tilt-card">
+              <span class="service-index">03</span>
+              <h3>Social Media</h3>
+              <p>Posts, carrosséis e packs visuais para Instagram e creators.</p>
+            </article>
+            <article class="service-card reveal tilt-card">
+              <span class="service-index">04</span>
+              <h3>Mockups</h3>
+              <p>Aplicações para streetwear, produtos digitais e apresentações.</p>
+            </article>
+            <article class="service-card reveal tilt-card">
+              <span class="service-index">05</span>
+              <h3>Capas</h3>
+              <p>Capas para música, vídeos, canais, playlists e lançamentos.</p>
+            </article>
+            <article class="service-card reveal tilt-card">
+              <span class="service-index">06</span>
+              <h3>Artes conceituais</h3>
+              <p>Peças com IA, pós-produção, textura e narrativa visual sombria.</p>
+            </article>
+            <article class="service-card reveal tilt-card">
+              <span class="service-index">07</span>
+              <h3>Conteúdo para creators</h3>
+              <p>Identidade, thumbnails e assets para games, anime e cultura geek.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section featured-section" aria-labelledby="featured-title">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Destaques</p>
+            <h2 id="featured-title">Projetos com presença de campanha.</h2>
+          </div>
+          <div class="featured-grid" id="featured-grid"></div>
+        </div>
+      </section>
+
+      <section class="section portfolio-section" id="portfolio" aria-labelledby="portfolio-title">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Portfólio</p>
+            <h2 id="portfolio-title">Arquivo vivo de conceitos, marcas e peças visuais.</h2>
+          </div>
+
+          <div class="portfolio-controls reveal" aria-label="Filtros do portfólio">
+            <label class="sr-only" for="portfolio-search">Buscar por nome ou tag</label>
+            <input
+              id="portfolio-search"
+              class="search-input"
+              type="search"
+              placeholder="Buscar por nome ou tag"
+              autocomplete="off"
+            />
+            <div class="filter-list" id="category-filters" role="list"></div>
+          </div>
+
+          <div class="portfolio-grid" id="portfolio-grid" aria-live="polite"></div>
+          <p class="empty-state" id="empty-state" hidden>
+            Nenhum projeto encontrado nessa combinação.
+          </p>
+        </div>
+      </section>
+
+      <section class="section process-section" id="processo" aria-labelledby="process-title">
+        <div class="section-inner split-layout">
+          <div class="section-kicker reveal">
+            <span>05</span>
+            <p>Processo</p>
+          </div>
+          <div class="section-content reveal">
+            <h2 id="process-title">Da referência bruta ao visual final pronto para marcar.</h2>
+            <ol class="process-list">
+              <li class="reveal">
+                <span>01</span>
+                <div>
+                  <h3>Briefing</h3>
+                  <p>Objetivo, público, contexto e energia visual do projeto.</p>
+                </div>
+              </li>
+              <li class="reveal">
+                <span>02</span>
+                <div>
+                  <h3>Pesquisa visual</h3>
+                  <p>Referências, códigos culturais, estética e direção criativa.</p>
+                </div>
+              </li>
+              <li class="reveal">
+                <span>03</span>
+                <div>
+                  <h3>Criação com IA</h3>
+                  <p>Geração de bases, composição, experimentos e atmosfera.</p>
+                </div>
+              </li>
+              <li class="reveal">
+                <span>04</span>
+                <div>
+                  <h3>Refinamento</h3>
+                  <p>Tipografia, contraste, grid, textura e acabamento premium.</p>
+                </div>
+              </li>
+              <li class="reveal">
+                <span>05</span>
+                <div>
+                  <h3>Entrega final</h3>
+                  <p>Arquivos organizados, prontos para publicação e aplicação.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contato" aria-labelledby="contact-title">
+        <div class="section-inner contact-layout reveal">
+          <div>
+            <p class="eyebrow">Contato</p>
+            <h2 id="contact-title">Vamos criar uma identidade que pareça inevitável.</h2>
+          </div>
+          <div class="contact-actions">
+            <a
+              class="btn btn-primary"
+              href="https://www.instagram.com/nyxvantore_designs/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Instagram @nyxvantore_designs
+            </a>
+            <a
+              class="btn btn-ghost"
+              href="https://wa.me/5500000000000"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp
+            </a>
+            <a class="contact-mail" href="mailto:contato@nyxvantoredesigns.com">
+              contato@nyxvantoredesigns.com
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>NyxVantore_Designs</p>
+        <button class="editor-toggle" id="editor-toggle" type="button" aria-expanded="false">
+          Editor
+        </button>
+      </div>
+
+      <section class="editor-panel" id="editor-panel" aria-labelledby="editor-title" hidden>
+        <div class="editor-inner">
+          <div class="editor-heading">
+            <div>
+              <p class="eyebrow">Local</p>
+              <h2 id="editor-title">Adicionar projeto</h2>
+            </div>
+            <p>
+              Os projetos salvos aqui ficam apenas neste navegador até serem
+              exportados.
+            </p>
+          </div>
+
+          <form class="editor-form" id="project-form">
+            <label>
+              Título
+              <input name="title" type="text" required />
+            </label>
+            <label>
+              Categoria
+              <input name="category" type="text" required />
+            </label>
+            <label>
+              Descrição curta
+              <input name="shortDescription" type="text" required />
+            </label>
+            <label>
+              Descrição completa
+              <textarea name="fullDescription" rows="5" required></textarea>
+            </label>
+            <label>
+              Imagem principal
+              <input name="mainImage" type="text" placeholder="assets/img/meu-projeto.jpg" />
+            </label>
+            <label>
+              Tags
+              <input name="tags" type="text" placeholder="dark, logo, anime" />
+            </label>
+            <label>
+              Ano
+              <input name="year" type="number" min="2000" max="2100" value="2026" required />
+            </label>
+            <label>
+              Tipo
+              <input name="type" type="text" placeholder="Identidade visual" required />
+            </label>
+            <label>
+              Projeto fictício ou real
+              <select name="fictional">
+                <option value="true">Fictício</option>
+                <option value="false">Real</option>
+              </select>
+            </label>
+            <label>
+              Link opcional
+              <input name="link" type="url" placeholder="https://..." />
+            </label>
+            <div class="editor-actions">
+              <button class="btn btn-primary" type="submit">Salvar projeto</button>
+              <button class="btn btn-ghost" id="export-json" type="button">
+                Exportar JSON
+              </button>
+              <button class="btn btn-danger" id="clear-local" type="button">
+                Limpar projetos locais
+              </button>
+            </div>
+          </form>
+
+          <label class="export-output" id="export-output-wrap" hidden>
+            JSON exportado
+            <textarea id="export-output" rows="10" readonly></textarea>
+          </label>
+        </div>
+      </section>
+    </footer>
+
+    <div
+      class="modal"
+      id="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-hidden="true"
+      hidden
+    >
+      <div class="modal-backdrop" data-modal-close></div>
+      <article class="modal-dialog" tabindex="-1">
+        <button class="modal-close" type="button" aria-label="Fechar projeto" data-modal-close>
+          ×
+        </button>
+        <div id="modal-content"></div>
+      </article>
+    </div>
+  </body>
+</html>
